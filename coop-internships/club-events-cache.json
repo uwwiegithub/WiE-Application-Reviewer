@@ -1,0 +1,73 @@
+{
+ "uwblueprint": {
+  "checked": 1795227629,
+  "events": []
+ },
+ "uwcsclub": {
+  "checked": 1796434023,
+  "events": [
+   {
+    "deadline_at": "",
+    "deadline_kind": "",
+    "ends_at": "2026-03-22T21:30:00.000Z",
+    "location": "Waterloo, Ontario",
+    "name": "FCI x LangChain: Building the Future Cities Hackathon (Hybrid",
+    "organizer": "Brave AI",
+    "source": "club-linktree",
+    "starts_at": "2026-03-22T13:30:00+00:00",
+    "status": "Open",
+    "tier": "uw",
+    "url": "https://luma.com/jgxybphu",
+    "when": "2026-03-22"
+   }
+  ]
+ },
+ "uwdsc": {
+  "checked": 1796434018,
+  "events": [
+   {
+    "deadline_at": "",
+    "deadline_kind": "",
+    "ends_at": "",
+    "location": "University of Waterloo",
+    "month_only": true,
+    "name": "CXC - Waterloo's Largest AI Hackathon",
+    "organizer": "UW Data Science Club",
+    "source": "club-linktree",
+    "starts_at": "2027-02-01T00:00:00-05:00",
+    "status": "Upcoming",
+    "tier": "uw",
+    "url": "https://cxc.uwdatascience.ca",
+    "when": "February 2027"
+   }
+  ]
+ },
+ "uwengsoc": {
+  "checked": 1796434027,
+  "events": []
+ },
+ "uwfintech": {
+  "checked": 1796434034,
+  "events": []
+ },
+ "uwieee": {
+  "checked": 1796434040,
+  "events": []
+ },
+ "uwpm": {
+  "checked": 1796434043,
+  "events": []
+ },
+ "uwstartups": {
+  "checked": 1796434037,
+  "events": []
+ },
+ "uwuxwaterloo": {
+  "checked": 1796434050,
+  "events": []
+ },
+ "uwwie": {
+  "checked": 1796434047,
+  "events": []
+ }
+}
